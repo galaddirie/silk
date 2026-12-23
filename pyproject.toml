@@ -34,7 +34,7 @@ static = ["lxml (>=5.2,<7.0)", "cssselect (>=1.2,<2.0)"]
 "Bug Tracker" = "https://github.com/galaddirie/silk/issues"
 
 [tool.poetry.group.dev.dependencies]
-pytest = ">=7.4.0"
+pytest = ">=9.0.3"
 pytest-asyncio = ">=0.21.1"
 mypy = "^1.15.0"
 pyright = "1.1.411"
